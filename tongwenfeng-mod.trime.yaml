@@ -307,6 +307,19 @@ preset_color_schemes:
     hilited_candidate_back_color: 0xff333333
     comment_text_color: 0xffff6c60
 
+  everforest_dark:
+    name: everforest_dark
+    author: Grunn69, based on Dark Temple
+    text_color: 0xff83c092
+    candidate_text_color: 0xffdbbc7f
+    back_color: 0xff2d353b
+    border_color: 0xff222222
+    hilited_text_color: 0xff7fbbb3
+    hilited_back_color: 0xff343f44
+    hilited_candidate_text_color: 0xffa7c080
+    hilited_candidate_back_color: 0xff333333
+    comment_text_color: 0xffe69875
+
   starcraft:
     name: 星際我爭霸／StarCraft
     author: Contralisk <contralisk@gmail.com>, original artwork by Blizzard Entertainment
