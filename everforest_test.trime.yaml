@@ -213,20 +213,21 @@ preset_color_schemes:
 #--------配色开始----------------#
   everforest_dark:
     name: everforest_me
-    text_color: "0xFF83C092"
-    candidate_text_color: "0xFFD3C6AA"
-    border_color: "0xFF222222"
-    hilited_text_color: "0xFF7FBBB3"
-    hilited_candidate_text_color: "0xFFA7C080"
-    hilited_candidate_back_color: "0x7D495156"
-    comment_text_color: "0xFFE69875"
-    candidate_background: "0xFF2E383C"
-    root_background: "0xFF2E383C"
-    key_back_color: "0xFF374145"
-    keyboard_back_color: "0xFF2E383C"
-    off_key_text_color: "0xFF000000"
-    text_back_color: "0xC6272E33"
-    key_symbol_color: "0xFFE67E80"
+    back_color: 0xFF2E383C
+    text_color: 0xFF83C092
+    candidate_text_color: 0xFFD3C6AA
+    border_color: 0xFF222222
+    hilited_text_color: 0xFF7FBBB3
+    hilited_candidate_text_color: 0xFFA7C080
+    hilited_candidate_back_color: 0xCC495156
+    comment_text_color: 0xFFE69875
+    candidate_background: 0xFF374145
+    root_background: 0xFF2E383C
+    key_back_color: 0xFF414B50
+    keyboard_back_color: 0xFF2E383C
+    off_key_text_color: 0xFF000000
+    text_back_color: 0xC6272E33
+    key_symbol_color: 0xFFE67E80
   yushe:
     name: 預設／default #方案名稱
     author: osfans #作者資訊
