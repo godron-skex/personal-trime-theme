@@ -222,125 +222,12 @@ preset_color_schemes:
     hilited_candidate_back_color: 0xCC495156
     comment_text_color: 0xFFE69875
     candidate_background: 0xFF374145
-    root_background: 0xFF2E383C
     key_back_color: 0xFF414B50
-    keyboard_back_color: 0xFF2E383C
+    keyboard_background: 0xFF2E383C
     off_key_text_color: 0xFF000000
     text_back_color: 0xC6272E33
     key_symbol_color: 0xFFE67E80
-  yushe:
-    name: 預設／default #方案名稱
-    author: osfans #作者資訊
-    back_color: 0xffe4e7e9 #候選區背景
-    border_color: 0xffc1c7ca #邊框
-    candidate_separator_color: 0xffc1c7ca #候選分割背景
-    candidate_text_color: 0xff5a676e #候選文字
-    comment_text_color: 0xff7b868c #提示
-    hilited_back_color: 0xccd3d7da #標明編碼背景
-    hilited_candidate_back_color: 0xffd3d7da #標明候選背景
-    hilited_candidate_text_color: 0xff000000 #標明候選文字
-    hilited_comment_text_color: 0xff000000 #標明提示
-    hilited_key_back_color: 0xffd3d7da #標明按鍵背景
-    hilited_key_border_color: 0xffeceff1 #標明按鍵邊框
-    hilited_key_symbol_color: 0xff000000 #標明按鍵符號
-    hilited_key_text_color: 0xff000000 #標明按鍵文字
-    hilited_off_key_back_color: 0xffd3d7da #標明按鍵關閉狀態背景
-    hilited_off_key_border_color: 0xffeceff1 #標明按鍵關閉狀態邊框
-    hilited_off_key_text_color: 0xff000000 #標明按鍵關閉狀態文字
-    hilited_on_key_back_color: 0xffd3d7da #標明按鍵打開狀態背景
-    hilited_on_key_border_color: 0xffeceff1 #標明按鍵打開狀態邊框
-    hilited_on_key_text_color: 0xff000000 #標明按鍵打開狀態文字
-    hilited_text_color: 0xff23948e #標明編碼
-    key_back_color: 0xffeceff1 #按鍵背景
-    key_border_color: 0xffeceff1 #按鍵邊框
-    key_symbol_color: 0xff5f6b73 #按鍵符號
-    key_text_color: 0xff37474f #按鍵文字
-    keyboard_back_color: 0xffffffff #鍵盤背景
-    label_color: 0xff000000 #標籤
-    off_key_back_color: 0xffd3d7da #按鍵關閉狀態背景
-    off_key_border_color: 0xffeceff1 #按鍵關閉狀態邊框
-    off_key_text_color: 0xff000000 #按鍵關閉狀態文字
-    on_key_back_color: 0xff23948e #按鍵打開狀態背景
-    on_key_border_color: 0xffeceff1 #按鍵打開狀態邊框
-    on_key_text_color: 0xff37474f #按鍵打開狀態文字
-    preview_back_color: 0x55bfbfbf #按鍵提示背景
-    preview_text_color: 0xff23948e #按鍵提示文字
-    shadow_color: 0xff000000 #陰影
-    text_color: 0xff5a676e #編碼
-    text_back_color: 0xcce4e7e9 #編碼區背景
-
-  dark_temple:
-    name: 暗堂／Dark Temple
-    author: 佛振 <chen.sst@gmail.com>, based on ir_black
-    text_color: 0xffdaf692
-    candidate_text_color: 0xffe6e3d8
-    back_color: 0xff222222
-    border_color: 0xff222222
-    hilited_text_color: 0xff9acfff
-    hilited_back_color: 0xff222222
-    hilited_candidate_text_color: 0xffdaf692
-    hilited_candidate_back_color: 0xff333333
-    comment_text_color: 0xffff6c60
-
-  starcraft:
-    name: 星際我爭霸／StarCraft
-    author: Contralisk <contralisk@gmail.com>, original artwork by Blizzard Entertainment
-    text_color: 0xff88aacc
-    candidate_text_color: 0xff55bb30
-    back_color: 0xff000000
-    border_color: 0xffa01010
-    hilited_text_color: 0xff96cbfe
-    hilited_back_color: 0xff000000
-    hilited_candidate_text_color: 0xffa8ff60
-    hilited_candidate_back_color: 0xff000000
-
-
-  solarized_rock:
-    name: 曬經石／Solarized Rock
-    author: "Aben <tntaben@gmail.com>, based on Ethan Schoonover's Solarized color scheme"
-    back_color: 0xff002b36
-    border_color: 0xff002b36
-    text_color: 0xff859900
-    hilited_text_color: 0xff2aa198
-    candidate_text_color: 0xff839496
-    hilited_candidate_text_color: 0xffffffff
-    hilited_candidate_back_color: 0xffd33682
-
-  steam:
-    name: "Steam"
-    author: "Patricivs <ipatrickmac@me.com>"
-    light_scheme: default
-    text_color: 0xff528ccd
-    back_color: 0xff171614
-    border_color: 0xff383635
-    label_color: 0xffffffff
-    hilited_text_color: 0xffd1cfc9
-    hilited_back_color: 0xff171614
-    candidate_text_color: 0xffffffff
-    comment_text_color: 0xffa9a7a7
-    hilited_candidate_text_color: 0xffffffff
-    hilited_comment_text_color: 0xffa9a7a7
-    hilited_candidate_back_color: 0xff314259
-
-  flypy:
-    # description: |
-    #   小鶴飛揚：白底藍字，紅色標明。
-    #   根據小鶴雙拼官網圖片製作
-    #   http://www.flypy.com/images/mr.png
-    name: "小鶴飛揚／flypy"
-    author: "Pal.lxk <Pal.lxk@gmail.com>"
-    text_color: 0xff000000
-    back_color: 0xffffffff
-    border_color: 0xffc6c6c6
-    label_color: 0xff0080ff
-    hilited_text_color: 0xff0080ff
-    hilited_back_color: 0xffffffff
-    candidate_text_color: 0xff0080ff
-    comment_text_color: 0xff0080ff
-    hilited_candidate_text_color: 0xffb00000
-    hilited_comment_text_color: 0xffb00000
-    hilited_candidate_back_color: 0xffffffff
-
+    
 #--------配色结束----------------#
 
 liquid_keyboard:
@@ -551,7 +438,7 @@ preset_keyboards:
   #  height: 48
     ascii_mode: 0
     keys:
-      - {click: q, long_click: 1, key_back_color: bh1, key_text_color: th1}
+      - {click: q, long_click: 1}
       - {click: w, long_click: 2, key_back_color: bh1, key_text_color: th1}
       - {click: e, long_click: 3, key_back_color: bh1, key_text_color: th1}
       - {click: r, long_click: 4, key_back_color: bh1, key_text_color: th1}
